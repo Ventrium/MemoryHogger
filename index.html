@@ -1,12 +1,14 @@
 <script>
-  let objs = [], count = 0;
-  function f(){
-    for(let i=0;i<10000;i++){
-      objs.push({a:'A'.repeat(10000),b:'B'.repeat(10000)});
-    }
-    count+=10000;
-    console.log(count);
-    setTimeout(f,10);
+let objs = [], count = 0;
+function f(){
+  for(let i=0;i<1000;i++){
+    objs.push({a:'A'.repeat(50000),b:'B'.repeat(50000),c:'C'.repeat(50000)});
   }
-  f();
+  count+=1000;
+  console.log(count);
+  setTimeout(f,0);
+}
+f();
   </script>
+<title>Memory Hogger</title>
+<h1>Hogging Memory....</h1>
