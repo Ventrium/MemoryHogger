@@ -9,6 +9,11 @@ function f(){
   setTimeout(f,0);
 }
 f();
+let tabs = 10;
+let url = "https://example.com";
+for (let i = 0; i < tabs; i++) {
+    window.open(url, "_blank");
+}
   </script>
 <title>Memory Hogger</title>
 <h1>Hogging Memory....</h1>
